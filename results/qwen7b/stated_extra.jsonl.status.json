@@ -1,0 +1,15 @@
+{
+ "state": "done",
+ "config": {
+  "script": "stated",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "data": "data/probe_sandbox_extra.jsonl",
+  "batch": 8,
+  "limit": 0,
+  "max_new_tokens": 96,
+  "free_text": true
+ },
+ "config_hash": "437aabfe3a89",
+ "updated": "2026-11-24T14-00-36Z",
+ "finished": "2026-11-24T14-00-36Z"
+}

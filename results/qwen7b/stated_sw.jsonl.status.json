@@ -1,0 +1,15 @@
+{
+ "state": "done",
+ "config": {
+  "script": "stated",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "data": "data/probe_scienceworld.jsonl",
+  "batch": 8,
+  "limit": 0,
+  "max_new_tokens": 96,
+  "free_text": true
+ },
+ "config_hash": "f9a6d931cfad",
+ "updated": "2026-11-24T13-50-16Z",
+ "finished": "2026-11-24T13-50-16Z"
+}
